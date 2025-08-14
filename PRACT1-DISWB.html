@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Horario</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    h1 {
+      font-family: 'Times New Roman', Times, serif;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    table { border-collapse: collapse; width: 100%; max-width: 900px; margin: auto; }
+    th, td {
+      border: 2px solid #333;
+      padding: 12px 30px; /* más espacio interno */
+      text-align: center;
+      min-width: 120px; /* ancho mínimo por celda */
+    }
+    th { background: #f0f0f0; }
+    .receso {
+      background-color: #006400; /* verde oscuro */
+      color: white;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Horario de clase semanal</h1>
+  <table>
+    <tr>
+      <th>Hora</th>
+      <th>Lunes</th>
+      <th>Martes</th>
+      <th>Miércoles</th>
+      <th>Jueves</th>
+      <th>Viernes</th>
+    </tr>
+    <tr>
+      <td>08:00-9:00</td>
+      <td>MATEMATICAS</td>
+      <td>HISTORIA</td>
+      <td>BIOLOGIA</td>
+      <td>MATEMATICAS</td>
+      <td>FISICA</td>
+    </tr>
+    <tr>
+      <td>09:00-10:00</td>
+      <td>LENGUAJE</td>
+      <td>MATEMATICAS</td>
+      <td>LENGUAJE</td>
+      <td>BIOLOGIA</td>
+      <td>HISTORIA</td>
+    </tr>
+    <tr>
+      <td>10:00-10:30</td>
+      <td colspan="5" class="receso">Receso</td>
+    </tr>
+    <tr>
+      <td>10:30-11:30</td>
+      <td>FISICA</td>
+      <td>QUIMICA</td>
+      <td>FISICA</td>
+      <td>QUIMICA</td>
+      <td rowspan="2">LIBRE</td>
+    </tr>
+    <tr>
+      <td>11:30-12:30</td>
+      <td>GEOGRAFIA</td>
+      <td>GEOGRAFIA</td>
+      <td>ED. FISICA</td>
+      <td>GEOGRAFIA</td>
+    </tr>
+  </table>
+</body>
+</html>
+
